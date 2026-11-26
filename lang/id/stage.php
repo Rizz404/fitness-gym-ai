@@ -75,7 +75,7 @@ return [
             'window_seat' => 'Kursi jendela',
             'quiet' => 'Sudut tenang',
             'projector' => 'Proyektor',
-            'sofa' => 'Kursi sofa',
+            'sofa' => 'Latihan sofa',
             'live_music' => 'Musik live',
             'trainer' => 'Instruktur',
             'equipment' => 'Perlengkapan latihan',
