@@ -7,7 +7,7 @@
 @media(max-width:767px) {
  .stage { --header:78px; --gutter:18px; --drawer:calc(100vw - 24px); --panel-bottom:155px; }.stage:has(.stage-program) { --panel-bottom:155px; }
  .stage-header { gap:8px; }.stage-header > :first-child { gap:8px; }.stage-header > :first-child > :last-child { max-width:150px; font-size:12px; }.stage-header > :first-child .text-xs { font-size:9px; }
- .gym-monogram { width:30px; height:34px; font-size:19px; }.stage-tools { gap:6px; }.stage-lang { padding:2px; font-size:10px; }.stage-lang a { padding:7px; }.sound-toggle { width:32px; height:34px; }
+ .gym-monogram { width:30px; height:34px; font-size:19px; }.stage-tools { gap:6px; }.stage-lang { padding:2px; font-size:10px; }.stage-lang a { padding:7px; min-width:24px; text-align:center; }.sound-toggle { width:32px; height:34px; }
  .stage-image { object-position:var(--stage-focus-mobile,60% 50%); }.stage-shade { opacity:.95; background:linear-gradient(90deg,var(--paper-deep),var(--shade)),linear-gradient(0deg,var(--paper-deep),transparent); }
  .stage-character { right:-40px; max-width:68%; height:32%; bottom:100px; opacity:.9; }
  .stage-welcome { top:106px; left:22px; width:calc(100% - 44px); }.stage-welcome h1 { font-size:42px; margin:18px 0; max-width:330px; }
