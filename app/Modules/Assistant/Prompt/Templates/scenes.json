@@ -5,6 +5,7 @@
         "fitness_program": "Selected program item: {value}",
         "training_area": "Selected training area: {value}",
         "facility": "Selected facility: {value}",
+        "catalog": "Programs (use these names and slugs): {value}",
         "reservation_draft": "Reservation draft on screen: {value}",
         "guidance": "Scene guidance: {value}",
         "none": "none"

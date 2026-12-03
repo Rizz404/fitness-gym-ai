@@ -415,6 +415,18 @@ class ConciergeChatTest extends TestCase
         $this->postJson('/demo/concierge/start')->assertTooManyRequests();
     }
 
+    public function test_the_concierge_knows_the_real_program_names_without_a_tool_call(): void
+    {
+        $this->gym->fitnessPrograms()->create(['name' => 'Hidden Item', 'slug' => 'hidden-item', 'category' => 'strength', 'price' => 32000, 'is_active' => false]);
+        $this->fakeReply();
+
+        $this->postJson('/demo/concierge/message', ['guest_token' => $this->startConversation(), 'message' => 'What programs do you have?'])->assertOk();
+
+        $prompt = $this->systemPromptOfLastRequest();
+        $this->assertStringContainsString('Programs (use these names and slugs): Gym Latte (gym-latte)', $prompt);
+        $this->assertStringNotContainsString('Hidden Item', $prompt);
+    }
+
     public function test_the_concierge_knows_which_facility_the_guest_is_reading(): void
     {
         $this->fakeReply();
